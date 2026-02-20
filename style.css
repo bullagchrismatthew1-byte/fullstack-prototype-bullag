@@ -1,0 +1,66 @@
+/* =====================================================
+   Phase 1 Required CSS Rules
+   ===================================================== */
+.page { display: none; }
+.page.active { display: block; }
+body.not-authenticated .role-logged-in { display: none; }
+body.authenticated .role-logged-out { display: none; }
+.role-admin { display: none; }
+body.is-admin .role-admin { display: block; }
+
+/* =====================================================
+   Extra Polish & Layout
+   ===================================================== */
+body {
+  background: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Toast Notifications */
+.toast-container {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 9999;
+}
+
+/* Status Badges */
+.badge-pending {
+  background: #ffc107;
+  color: #212529;
+}
+.badge-approved {
+  background: #198754;
+  color: #fff;
+}
+.badge-rejected {
+  background: #dc3545;
+  color: #fff;
+}
+
+/* Table Header Styling */
+.table th {
+  background: #343a40;
+  color: #fff;
+}
+
+/* Section Cards */
+.section-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+/* Verified / Unverified icons */
+.verified-icon {
+  color: #198754;
+}
+.unverified-icon {
+  color: #adb5bd;
+}
