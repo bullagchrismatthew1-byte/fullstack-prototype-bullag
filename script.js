@@ -15,7 +15,7 @@ function handleRouting() {
   const hash = window.location.hash || '#/';
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
 
-  // Auth guards
+  // Auth guard
   if (PROTECTED.includes(hash) && !currentUser) {
     showToast('Please log in first.', 'warning');
     navigateTo('#/login');

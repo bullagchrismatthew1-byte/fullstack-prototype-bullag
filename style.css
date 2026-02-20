@@ -9,7 +9,7 @@ body.authenticated .role-logged-out { display: none; }
 body.is-admin .role-admin { display: block; }
 
 /* =====================================================
-   Extra Polish & Layout
+   Extra Polish & Layouts
    ===================================================== */
 body {
   background: #f8f9fa;
